@@ -1,0 +1,22 @@
+[package]
+name = "vidman-application"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+blake3.workspace = true
+futures.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+reqwest.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+vidman-contracts = { path = "../vidman-contracts" }
+vidman-domain = { path = "../vidman-domain" }
+vidman-storage = { path = "../vidman-storage" }
+
+[dev-dependencies]
+async-trait.workspace = true

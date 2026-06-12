@@ -1,0 +1,52 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/vidman-api",
+    "crates/vidman-application",
+    "crates/vidman-cli",
+    "crates/vidman-config",
+    "crates/vidman-contracts",
+    "crates/vidman-domain",
+    "crates/vidman-local",
+    "crates/vidman-media",
+    "crates/vidman-metadata",
+    "crates/vidman-persistence",
+    "crates/vidman-storage",
+    "crates/vidman-webdav",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.94"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Linlinliny/Video-Asset-Manager"
+
+[workspace.dependencies]
+async-trait = "0.1"
+blake3 = "1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive", "env", "string"] }
+hex = "0.4"
+dirs = "6"
+futures = "0.3"
+percent-encoding = "2"
+quick-xml = { version = "0.38", features = ["serialize"] }
+regex = "1"
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tempfile = "3"
+thiserror = "2"
+tokio = { version = "1", features = ["fs", "io-util", "macros", "process", "rt-multi-thread", "signal", "sync", "time"] }
+toml = "0.8"
+toml_edit = { version = "0.22", features = ["serde"] }
+unicode-normalization = "0.1"
+uuid = { version = "1", features = ["serde", "v4", "v7"] }
+walkdir = "2"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"

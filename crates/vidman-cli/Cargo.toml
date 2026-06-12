@@ -1,0 +1,43 @@
+[package]
+name = "vidman-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+name = "vidman_cli"
+path = "src/lib.rs"
+
+[[bin]]
+name = "vidman"
+path = "src/main.rs"
+
+[[bin]]
+name = "vam"
+path = "src/vam.rs"
+
+[dependencies]
+chrono.workspace = true
+blake3.workspace = true
+percent-encoding.workspace = true
+reqwest.workspace = true
+clap.workspace = true
+dirs.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tokio.workspace = true
+uuid.workspace = true
+vidman-application = { path = "../vidman-application" }
+vidman-config = { path = "../vidman-config" }
+vidman-contracts = { path = "../vidman-contracts" }
+vidman-domain = { path = "../vidman-domain" }
+vidman-local = { path = "../vidman-local" }
+vidman-media = { path = "../vidman-media" }
+vidman-metadata = { path = "../vidman-metadata" }
+vidman-persistence = { path = "../vidman-persistence" }
+vidman-storage = { path = "../vidman-storage" }
+
+[dev-dependencies]
+tempfile.workspace = true

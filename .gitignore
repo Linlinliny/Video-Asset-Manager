@@ -1,0 +1,14 @@
+/target/
+/.DS_Store
+*.db
+*.db-shm
+*.db-wal
+*.log
+.video-manager-plan.json
+cs/
+111/
+testbeds/
+.env
+tt/
+codex-provider-sync/
+测试/

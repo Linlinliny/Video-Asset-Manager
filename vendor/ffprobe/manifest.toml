@@ -1,0 +1,49 @@
+schema_version = 1
+
+[[artifacts]]
+platform = "macos-arm64"
+binary_path = "vendor/ffprobe/macos-arm64/ffprobe"
+version = "8.1.1"
+license = "LGPL-2.1-or-later"
+upstream_git = "https://git.ffmpeg.org/ffmpeg.git"
+upstream_ref = "refs/tags/n8.1.1"
+upstream_ref_commit = "150ba6ddfabb5c433bb2fb3ee546d2a96e59066d"
+source_url = "https://ffmpeg.org/releases/ffmpeg-8.1.1.tar.xz"
+source_archive_sha256 = "b6863adde98898f42602017462871b5f6333e65aec803fdd7a6308639c52edf3"
+binary_sha256 = "88096e4d3dc989f10ed6b9a01f0b310db68e0214039ad96d6f8d8d16aacf5f60"
+build_method = "scripts/build-bundled-ffprobe.sh --platform macos-arm64"
+configure = "--disable-autodetect --disable-doc --disable-debug --disable-ffmpeg --disable-ffplay --enable-ffprobe --enable-static --disable-shared --arch=arm64"
+notes = "Built from official FFmpeg 8.1.1 source on macOS arm64 with Apple clang 17.0.0. No --enable-gpl or --enable-nonfree flags."
+
+[[artifacts]]
+platform = "macos-x86_64"
+binary_path = "vendor/ffprobe/macos-x86_64/ffprobe"
+version = ""
+license = ""
+source_url = ""
+source_archive_sha256 = ""
+binary_sha256 = ""
+build_method = ""
+notes = "TODO: fill before shipping bundled ffprobe"
+
+[[artifacts]]
+platform = "linux-arm64"
+binary_path = "vendor/ffprobe/linux-arm64/ffprobe"
+version = ""
+license = ""
+source_url = ""
+source_archive_sha256 = ""
+binary_sha256 = ""
+build_method = ""
+notes = "TODO: fill before shipping bundled ffprobe"
+
+[[artifacts]]
+platform = "linux-x86_64"
+binary_path = "vendor/ffprobe/linux-x86_64/ffprobe"
+version = ""
+license = ""
+source_url = ""
+source_archive_sha256 = ""
+binary_sha256 = ""
+build_method = ""
+notes = "TODO: fill before shipping bundled ffprobe"
